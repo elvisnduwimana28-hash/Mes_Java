@@ -1,0 +1,10 @@
+package TD6;
+
+public class Main {
+	
+	public static void main(String Args[]) {
+		Personne teste = new Personne("NDUWIMANA","Elvis",26);
+		System.out.println(teste.toString());
+	}
+
+}

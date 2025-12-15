@@ -1,0 +1,6 @@
+package TD6;
+
+public class Serialiser {
+	FileOutputStram fichier= new FileOutputStram ('fichier.txt');
+
+}

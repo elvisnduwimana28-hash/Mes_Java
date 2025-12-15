@@ -1,0 +1,25 @@
+package TD5;
+
+import java.io.File;
+import java.io.FileReader;
+import java.io.IOException;
+
+public class FileReader1 {
+	public static void main (String Args[]) {
+		
+		File fichier= new File("src/TD5/texte.txt");
+		try {
+			FileReader lecture = new FileReader(fichier);
+			int i;
+			while((i=lecture.read())!=1) {
+				System.out.println((char)i);
+			}
+			lecture.close();
+		}catch(IOException e) {
+			e.printStackTrace();
+			
+		}
+		
+	}
+
+}

@@ -1,0 +1,5 @@
+package Polymorphia;
+
+public abstract class Monstre {
+
+}

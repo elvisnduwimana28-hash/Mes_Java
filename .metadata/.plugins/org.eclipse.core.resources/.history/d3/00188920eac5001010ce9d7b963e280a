@@ -1,0 +1,17 @@
+package td4;
+
+import java.util.ArrayList;
+
+public class Main {
+	public static void main(String Args[]) {
+		ArrayList <String> Pokemons = new ArrayList<>();
+		Pokemons.add(" Pikachu");
+		Pokemons.add(" Salamèche");
+		Pokemons.add(" Bullbizarre");
+		
+		System.out.println(Pokemons);
+		
+		
+	}
+
+}

@@ -1,0 +1,27 @@
+package TD6;
+
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.ObjectInputStream;
+import java.io.ObjectOutputStream;
+
+public class Serialiser {
+	
+	public static void main(String Args[]) throws IOException {
+		
+		Personne teste = new Personne("NDUWIMANA","Elvis",26);
+		FileOutputStream fichier= new FileOutputStream ("src/TD6/fichier.txt");
+		ObjectOutputStream flux = new ObjectOutputStream(fichier);
+		flux.writeObject(teste);
+		
+		FileInputStream fichier1= new FileInputStream ("src/TD6/fichier.txt");
+		ObjectInputStream flux1 = new ObjectInputStream(fichier1);
+		Object objet = (Object) flux1.readObject();
+		
+		
+		
+	}
+	
+
+}
